@@ -18,7 +18,7 @@ The system is designed to closely resemble **real-world banking / fintech fraud 
 ---
 
 ## 🗂️ Project Structure
-
+```
 Fraud_Risk_System/
 │
 ├── Diagrams/
@@ -43,7 +43,7 @@ Fraud_Risk_System/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
+```
 ---
 
 
